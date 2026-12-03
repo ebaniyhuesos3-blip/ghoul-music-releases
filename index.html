@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0912">
+  <meta property="og:title" content="GhOuL music">
+  <meta property="og:description" content="Открыть трек или плейлист в приложении GhOuL music">
+  <title>Открыть в GhOuL music</title>
+  <link rel="stylesheet" href="open.css">
+</head>
+<body>
+  <main class="card">
+    <div class="brand">GhOuL <span>music</span></div>
+    <h1 id="title">Открываем…</h1>
+    <p id="lead">Если приложение не открылось само, нажми кнопку ниже.</p>
+    <a id="open" class="button primary" href="#">Открыть в GhOuL music</a>
+    <section id="manual" class="manual">
+      <p>Не открывается? Скопируй ссылку и вставь её в поиск GhOuL music:</p>
+      <code id="app-link"></code>
+      <button id="copy" class="button ghost" type="button">Скопировать</button>
+    </section>
+    <p class="foot">Приложения ещё нет? <a id="download" href="#">Скачать GhOuL music</a> для Windows или Android.</p>
+  </main>
+  <noscript><p class="foot">Для открытия включи JavaScript.</p></noscript>
+  <script src="link.js"></script>
+  <script src="open.js"></script>
+</body>
+</html>
