@@ -1,0 +1,4 @@
+{
+ "payload": "{\"schema\":1,\"version\":1798066654,\"issued\":\"2026-12-23T22:57:34.731Z\",\"expires\":\"2027-06-21T22:57:34.731Z\",\"profiles\":[{\"id\":\"frankfurt-tcp\",\"host\":\"79.76.125.62\",\"port\":443,\"uuid\":\"5957a678-b1eb-49b6-9939-a830f05180d6\",\"flow\":\"xtls-rprx-vision\",\"serverName\":\"addons.mozilla.org\",\"publicKey\":\"BPjTsBR3ghuGVnLDVxBIM7L8bNR5r2VucxcPHOPD5xw\",\"shortId\":\"76ad329c8dd6b434\",\"fingerprint\":\"chrome\"},{\"id\":\"frankfurt-xhttp\",\"host\":\"79.76.125.62\",\"port\":8443,\"uuid\":\"5957a678-b1eb-49b6-9939-a830f05180d6\",\"flow\":\"\",\"network\":\"xhttp\",\"path\":\"/bc5a4cc9ce8c\",\"serverName\":\"cloud.oracle.com\",\"publicKey\":\"BPjTsBR3ghuGVnLDVxBIM7L8bNR5r2VucxcPHOPD5xw\",\"shortId\":\"c744b88a4ac89c1c\",\"fingerprint\":\"chrome\"}]}",
+ "signature": "MEUCIFVVYkV6vMawU6HZvN2rRKJ8w7hehB0SrS/NNDhdHCQ/AiEAuB27S1iKLVuOMaR9PleDpIOQO5oN5qIynyibwjzF9Sk="
+}
