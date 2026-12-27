@@ -3,14 +3,14 @@
   "channel": "stable",
   "platform": "windows-x64",
   "version": "4.1.43",
-  "build": 169,
+  "build": 185,
   "minimumMiniSha256": "910fe6ed36dbc25be1bd70173360c70f0259b793b8fc9b48e558bddd7c940dff",
-  "issued": "2026-12-24T02:22:10.694Z",
-  "expires": "2027-03-23T02:22:10.694Z",
+  "issued": "2026-12-27T22:01:07.816Z",
+  "expires": "2027-03-26T22:01:07.816Z",
   "artifact": {
-    "url": "https://github.com/ebaniyhuesos3-blip/ghoul-music-releases/releases/download/b169/GhOuL-music-Setup-4.1.43-169.exe",
-    "bytes": 134819840,
-    "sha256": "d5f96da60a8e20d6f21478992a3543e75b7ad6401544bc2987c66704c733501e"
+    "url": "https://github.com/ebaniyhuesos3-blip/ghoul-music-releases/releases/download/b185/GhOuL-music-Setup-4.1.43-185.exe",
+    "bytes": 139114496,
+    "sha256": "db998c2eebd753f7db07b6c4781cc1d2bf8ac936f9e3fdea8977e5f4d6f16842"
   },
-  "signature": "fxNFgixWapTr2fUCNjEaO2ASYGKXLRi3s4pK3xH/Lsg5grzmN20OH7F8ExEabrFwAG6CkXMEwUwkO5Lm/SyHAQ=="
+  "signature": "cNlD22PTOH19yNBPGIzwOYZeUqEuYK2RH/mBrWxg6yJWQflEscFEXqoRjcUQJUW2e8QVM6UwktcFq/eMU5rqAA=="
 }
